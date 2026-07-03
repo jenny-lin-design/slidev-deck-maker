@@ -1,0 +1,10 @@
+{
+  "name": "slidev-deck-maker",
+  "description": "Create web-based slide decks with Slidev and inject fine-grained motion with Anime.js — all through conversation with Claude. Bundles the official Slidev skill and an Anime.js v4 skill.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jenny Lin",
+    "email": "jenny-lin@eup.com.tw"
+  },
+  "license": "MIT"
+}

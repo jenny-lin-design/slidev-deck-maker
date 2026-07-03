@@ -1,0 +1,17 @@
+{
+  "name": "jenny-skills",
+  "owner": {
+    "name": "Jenny Lin",
+    "email": "jenny-lin@eup.com.tw"
+  },
+  "plugins": [
+    {
+      "name": "slidev-deck-maker",
+      "description": "Author Slidev decks and inject Anime.js motion entirely through conversation with Claude.",
+      "source": {
+        "source": "git-subdir",
+        "path": "plugins/slidev-deck-maker"
+      }
+    }
+  ]
+}
